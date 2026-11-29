@@ -49,14 +49,14 @@ Feb. 2017 – Oct. 2017 · 8 mos
 
 ### Freelance Software Developer
 
-[SMM Panel](https://web.archive.org/web/20260417020028/https://4buzz.com/) · Formiga, Minas Gerais, Brazil\
+[4Buzz](https://web.archive.org/web/20260417020028/https://4buzz.com/) · Formiga, Minas Gerais, Brazil\
 Feb. 2014 – Jan. 2017 · 2 yrs 11 mos
 
 ## Skills
 
-- **DevOps:** Google Cloud Platform (GCP), Docker, Kubernetes (GKE), CI/CD, GitHub Actions, Linux, VPS, Git e Terraform.
 - **Back-end:** PHP, Laravel, APIs REST, SQL, PostgreSQL, MySQL, SQLite, Redis, Pest, PHPUnit, Node.js, Python e Go.
 - **Front-end:** Vue.js, Nuxt.js, React, Next.js, Tailwind CSS, HTML5, CSS3, TypeScript, JavaScript, Inertia.js, Vitest e Playwright.
+- **DevOps:** AWS, Google Cloud Platform (GCP), Docker, Kubernetes (GKE), CI/CD, GitHub Actions, Linux, VPS, Git e Terraform.
 - **IA:** Uso diário de LLMs, Codex e cubic.dev no último ano.
 - **Áreas de conhecimento:** E-commerce, SaaS, mercados de previsão, performance, redução de custos, automação de processos e APIs de redes sociais.
 
@@ -73,7 +73,7 @@ Feb. 2014 – Jan. 2017 · 2 yrs 11 mos
 
 - Estágio na Unimed em Ciudad del Este, Paraguai, em 2014, trabalhando com SQL e Crystal Reports.
 - Projeto de extensão: **Speech**, software para crianças autistas.
-- Trabalho de conclusão de curso: *Um Protótipo de Simulador Empresarial Acadêmico para o Setor Atacadista*.
+- Trabalho de conclusão de curso: [*Um Protótipo de Simulador Empresarial Acadêmico para o Setor Atacadista*.](https://formiga.ifmg.edu.br/documents/2017/PublicacoesTCCsBiblioteca/Monografia-BrunoTome.pdf)
 
 ## Entre em contato
 
