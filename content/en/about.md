@@ -17,7 +17,7 @@ I migrated the Seguidores e-commerce platform from Shopify to a tailored Laravel
 
 Since June 2025, I've been the founding engineer at Kuest, building open-source white-label infrastructure for prediction markets. I helped shape its architecture and onboarding so non-technical users could launch their own market in under 15 minutes. I also supported the founder in investor meetings, translating between English and Portuguese and explaining technical details.
 
-My technical background includes 9 years with Laravel and its ecosystem, 7 years with Vue.js, and 5 years with React, Next.js, and TypeScript, alongside 7 years running Docker and 3 running Kubernetes in production.
+My technical background includes 9 years with Laravel and its ecosystem, 7 years with Vue.js, and 5 years with Node.js, TypeScript, React and Next.js, alongside 7 years running Docker and 3 running Kubernetes in production.
 
 Based in Brazil (UTC−3). Fluent in English (C1).
 

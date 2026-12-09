@@ -17,7 +17,7 @@ Migrei o e-commerce Seguidores do Shopify para uma solução Laravel personaliza
 
 Desde junho de 2025, sou o founding engineer na Kuest, construindo uma infraestrutura open-source white-label para mercados de previsão. Ajudei a moldar sua arquitetura e integração para que usuários não técnicos pudessem lançar seu próprio mercado em menos de 15 minutos. Também apoiei o fundador em reuniões com investidores, traduzindo entre inglês e português e explicando detalhes técnicos.
 
-Minha experiência técnica inclui 9 anos com a Laravel e seu ecossistema, 7 anos com Vue.js e 5 anos com React, Next.js e TypeScript, além de 7 anos usando Docker e 3 usando Kubernetes em produção.
+Minha experiência técnica inclui 9 anos com a Laravel e seu ecossistema, 7 anos com Vue.js e 5 anos com Node.js, TypeScript, React e Next.js, além de 7 anos usando Docker e 3 usando Kubernetes em produção.
 
 Moro no Brasil (UTC−3). Fluente em inglês (C1).
 
